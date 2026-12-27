@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "引用本资料时请使用以下信息。"
+title: "全国大学生电子设计竞赛（TI 杯）控制类开源方案研究"
+abstract: "6 道控制类赛题的开源方案索引、36 个仓库的许可核验、复刻可行性排序与四周训练计划。"
+type: dataset
+authors:
+  - name: "wujing88"
+    website: "https://github.com/wujing88"
+date-released: "2026-12-27"
+url: "https://github.com/wujing88/nuedc-control-research"
+license: CC-BY-4.0
+keywords:
+  - NUEDC
+  - TI Cup
+  - control systems
+  - embedded
+  - MSPM0
+  - STM32

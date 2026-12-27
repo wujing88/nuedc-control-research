@@ -51,3 +51,11 @@ data/
 ## 许可
 
 本仓库文档采用 [CC BY 4.0](LICENSE) 许可，引用请注明出处。
+
+## English
+
+A research index for the control track of the National Undergraduate Electronic Design Contest (TI Cup).
+
+It covers six problems (2015B wind pendulum, 2017B ball balancing, 2023E moving-target tracking, 2024H autonomous car, 2025E laser aiming, 2015J ball-on-beam), verifies 36 open-source repositories for availability and license, ranks the reproducible options, and lays out a four-week plan for a three-person team.
+
+The repository contains documentation and metadata only. Third-party source code, problem statements, design reports, and demo videos are not redistributed. Upstream projects remain under their own licenses, listed in [NOTICE.md](NOTICE.md).
